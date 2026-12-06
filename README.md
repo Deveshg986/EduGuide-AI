@@ -71,7 +71,7 @@ EduGuide AI uses a modular conversational architecture.
 
 **Platform:** Botpress Cloud
 
-**Live Webchat:** [Insert your published EduGuide AI Webchat URL here]
+**Live Webchat:** [https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/04/14/20261204141137-6HIMUDHK.json]
 
 The chatbot is hosted on Botpress Cloud and can be accessed through its published Webchat link.
 
