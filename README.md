@@ -97,7 +97,6 @@ EduGuide-AI/
     ├── 04_Quiz_Agent.png
     ├── 05_Study_Coach.png
     ├── 06_Resource_Agent.png
-    └── 07_Live_Webchat.png
 ```
 
 ## ⚙️ Accessing the Project
